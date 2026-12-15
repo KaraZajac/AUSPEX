@@ -136,6 +136,10 @@ pnpm exec tsx tools/gen-sources-bib.ts      # regenerate the source bibliography
 The atlas is the source of truth; `make verify` must be clean before any commit (a pre-commit hook
 enforces it).
 
+## Community
+
+Questions and ideas are welcome in this project's thread in [The Abyss](https://discord.gg/TGh8Ww2acj), my Discord server for cybersecurity, geopolitics, elections and privacy.
+
 ## Citation and license
 
 **Cite this dataset** via [CITATION.cff](CITATION.cff) (GitHub renders a "Cite this repository"
